@@ -1,8 +1,8 @@
 {
-  "versionCode": 137,
-  "versionName": "0.9.44",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.44.apk",
-  "sha256": "5c6cdf00b271fec33a8d1ea8839a1e0382453b0e466fd8e65445b09513eec87b",
-  "size": 9428483,
-  "notes": "No primeiro minuto do CarPlay as luzes automáticas e o ShiftPower esperam. Diagnóstico pode trazer o log do serviço do CarPlay, sem nomes nem números."
+  "versionCode": 139,
+  "versionName": "0.9.45",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.45.apk",
+  "sha256": "1966c7f1065b2653889d0706b4a2d089c8e599c71ebc343face200a722169765",
+  "size": 9430379,
+  "notes": "Botão LIBERAR LOG DO CARPLAY no Diagnóstico. O OBD não fecha mais 10 min depois de abrir o CarPlay + Bravo."
 }
