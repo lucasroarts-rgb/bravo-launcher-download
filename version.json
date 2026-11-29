@@ -1,8 +1,8 @@
 {
-  "versionCode": 135,
-  "versionName": "0.9.43",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.43.apk",
-  "sha256": "5edc9b14af1be754099b9627a797f32c0ff60602349d80f62e17a463b971aca3",
-  "size": 9427163,
-  "notes": "APPS de volta no dock. Sem o \"Bravo, ativar\". Música do CarPlay no painel religada, perguntas ao CarPlay só 30 s depois de conectar. Aviso de CarPlay caído com FECHAR."
+  "versionCode": 137,
+  "versionName": "0.9.44",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.44.apk",
+  "sha256": "5c6cdf00b271fec33a8d1ea8839a1e0382453b0e466fd8e65445b09513eec87b",
+  "size": 9428483,
+  "notes": "No primeiro minuto do CarPlay as luzes automáticas e o ShiftPower esperam. Diagnóstico pode trazer o log do serviço do CarPlay, sem nomes nem números."
 }
