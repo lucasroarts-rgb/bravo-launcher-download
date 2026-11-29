@@ -1,8 +1,8 @@
 {
-  "versionCode": 133,
-  "versionName": "0.9.42",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.42.apk",
-  "sha256": "3b8bde29da9845e931ee759995ac957b66b31e8d2f0a28cfa7a38605ef8cb48b",
-  "size": 9427347,
-  "notes": "Aviso quando o CarPlay cai e o Bluetooth não volta, com REINICIAR PLACA e RELIGAR BLUETOOTH. Voz espera a central e o CarPlay assentarem na partida."
+  "versionCode": 135,
+  "versionName": "0.9.43",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.43.apk",
+  "sha256": "5edc9b14af1be754099b9627a797f32c0ff60602349d80f62e17a463b971aca3",
+  "size": 9427163,
+  "notes": "APPS de volta no dock. Sem o \"Bravo, ativar\". Música do CarPlay no painel religada, perguntas ao CarPlay só 30 s depois de conectar. Aviso de CarPlay caído com FECHAR."
 }
