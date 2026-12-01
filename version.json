@@ -1,8 +1,8 @@
 {
-  "versionCode": 141,
-  "versionName": "0.9.46",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.46.apk",
-  "sha256": "626d2033671b5787f91b84b2c9e14a70700865677d7c4ee4b212d892619f02aa",
-  "size": 9430843,
-  "notes": "Se o OBD ficar mudo com o motor ligado, o launcher reabre o ELM327 sozinho em uns 20 s."
+  "versionCode": 143,
+  "versionName": "0.9.47",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.47.apk",
+  "sha256": "4645bd4490be3a116b94f2461e2bfc9b780a90b64a64a2ffe5012615b3b23faa",
+  "size": 9433667,
+  "notes": "Giro e velocidade mais rápidos com o HUD, sem aviso falso de bateria, relógio --:-- até acertar a hora."
 }
