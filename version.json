@@ -1,8 +1,8 @@
 {
-  "versionCode": 139,
-  "versionName": "0.9.45",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.45.apk",
-  "sha256": "1966c7f1065b2653889d0706b4a2d089c8e599c71ebc343face200a722169765",
-  "size": 9430379,
-  "notes": "Botão LIBERAR LOG DO CARPLAY no Diagnóstico. O OBD não fecha mais 10 min depois de abrir o CarPlay + Bravo."
+  "versionCode": 141,
+  "versionName": "0.9.46",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.46.apk",
+  "sha256": "626d2033671b5787f91b84b2c9e14a70700865677d7c4ee4b212d892619f02aa",
+  "size": 9430843,
+  "notes": "Se o OBD ficar mudo com o motor ligado, o launcher reabre o ELM327 sozinho em uns 20 s."
 }
