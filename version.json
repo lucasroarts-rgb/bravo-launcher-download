@@ -1,8 +1,8 @@
 {
-  "versionCode": 143,
-  "versionName": "0.9.47",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.47.apk",
-  "sha256": "4645bd4490be3a116b94f2461e2bfc9b780a90b64a64a2ffe5012615b3b23faa",
-  "size": 9433667,
-  "notes": "Giro e velocidade mais rápidos com o HUD, sem aviso falso de bateria, relógio --:-- até acertar a hora."
+  "versionCode": 145,
+  "versionName": "0.9.48",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.48.apk",
+  "sha256": "0ae95fdc2fbed3f2260eb6832fee287d180c51d6c202f926d464b33e7fb87e35",
+  "size": 9434051,
+  "notes": "Ponteiro mais liso com o HUD: a pergunta do launcher para na primeira resposta."
 }
