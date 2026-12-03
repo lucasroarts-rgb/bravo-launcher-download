@@ -1,8 +1,8 @@
 {
-  "versionCode": 145,
-  "versionName": "0.9.48",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.48.apk",
-  "sha256": "0ae95fdc2fbed3f2260eb6832fee287d180c51d6c202f926d464b33e7fb87e35",
-  "size": 9434051,
-  "notes": "Ponteiro mais liso com o HUD: a pergunta do launcher para na primeira resposta."
+  "versionCode": 147,
+  "versionName": "0.9.49",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.49.apk",
+  "sha256": "b4d57ac4324630d941a6fbb213d64df95e337cc352912be9ab3cdfdb939c6fda",
+  "size": 9437615,
+  "notes": "Layout novo Injeção, no estilo das telas de injeção programável."
 }
