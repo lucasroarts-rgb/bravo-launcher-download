@@ -1,8 +1,8 @@
 {
-  "versionCode": 147,
-  "versionName": "0.9.49",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.49.apk",
-  "sha256": "b4d57ac4324630d941a6fbb213d64df95e337cc352912be9ab3cdfdb939c6fda",
-  "size": 9437615,
-  "notes": "Layout novo Injeção, no estilo das telas de injeção programável."
+  "versionCode": 149,
+  "versionName": "0.9.50",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.50.apk",
+  "sha256": "1f417cf3f4552cd1318b91be6fb81fbfa789c1ba7acee690015c697f11e626ca",
+  "size": 9443695,
+  "notes": "Layout Dados do OBD, data do abastecimento que se acerta sozinha, litros no relatório, HUD e GPS mais estáveis"
 }
