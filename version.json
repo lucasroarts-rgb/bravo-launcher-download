@@ -1,8 +1,8 @@
 {
-  "versionCode": 151,
-  "versionName": "0.9.51",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.51.apk",
-  "sha256": "92d24918435f910c2c2f81725818f735fec133c931000514cde57cf21aa56972",
-  "size": 9450071,
-  "notes": "Viagens com CarPlay na frente chegam no relatório, hora do iPhone pela placa (firmware 18), Dados do OBD mantém o último número"
+  "versionCode": 153,
+  "versionName": "0.9.52",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.52.apk",
+  "sha256": "cc351f9e8f3b6e26c465936fec3f66b05b47e1453eff605225624dee1bc8065a",
+  "size": 9450471,
+  "notes": "Tanque estimado no Dados do OBD"
 }
