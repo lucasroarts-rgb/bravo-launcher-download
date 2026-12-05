@@ -1,8 +1,8 @@
 {
-  "versionCode": 149,
-  "versionName": "0.9.50",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.50.apk",
-  "sha256": "1f417cf3f4552cd1318b91be6fb81fbfa789c1ba7acee690015c697f11e626ca",
-  "size": 9443695,
-  "notes": "Layout Dados do OBD, data do abastecimento que se acerta sozinha, litros no relatório, HUD e GPS mais estáveis"
+  "versionCode": 151,
+  "versionName": "0.9.51",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.51.apk",
+  "sha256": "92d24918435f910c2c2f81725818f735fec133c931000514cde57cf21aa56972",
+  "size": 9450071,
+  "notes": "Viagens com CarPlay na frente chegam no relatório, hora do iPhone pela placa (firmware 18), Dados do OBD mantém o último número"
 }
