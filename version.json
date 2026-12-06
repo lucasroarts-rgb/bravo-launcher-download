@@ -1,8 +1,8 @@
 {
-  "versionCode": 155,
-  "versionName": "0.9.53",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.53.apk",
-  "sha256": "92106aef9f19b9d2bfc5bc926873896169264ab3d9288b49dce9f394d1168553",
-  "size": 9455379,
-  "notes": "Relatório compactado com retomada, GPS até acertar a hora, firmware 19"
+  "versionCode": 157,
+  "versionName": "0.9.54",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.54.apk",
+  "sha256": "85cab86a62022ab2debb95d2bd402f04c5aa32173212824d235adbcc5ba9531e",
+  "size": 9456503,
+  "notes": "Abastecimento sem data ganha a data pelo hodômetro e pelas viagens"
 }
