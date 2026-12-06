@@ -1,8 +1,8 @@
 {
-  "versionCode": 153,
-  "versionName": "0.9.52",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.52.apk",
-  "sha256": "cc351f9e8f3b6e26c465936fec3f66b05b47e1453eff605225624dee1bc8065a",
-  "size": 9450471,
-  "notes": "Tanque estimado no Dados do OBD"
+  "versionCode": 155,
+  "versionName": "0.9.53",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.53.apk",
+  "sha256": "92106aef9f19b9d2bfc5bc926873896169264ab3d9288b49dce9f394d1168553",
+  "size": 9455379,
+  "notes": "Relatório compactado com retomada, GPS até acertar a hora, firmware 19"
 }
