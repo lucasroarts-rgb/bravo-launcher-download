@@ -1,8 +1,8 @@
 {
-  "versionCode": 161,
-  "versionName": "0.9.56",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.56.apk",
-  "sha256": "920237aaf7f30354d56a9972eecc5bd321eaf95fd09d0b865bd628c85de40671",
-  "size": 9460911,
-  "notes": "Data do abastecimento à mão, data pelo hodômetro das viagens, GPS espera 15 min antes de recomeçar, lista de PIDs lembrada com o HUD"
+  "versionCode": 163,
+  "versionName": "0.9.57",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.57.apk",
+  "sha256": "9c8add649badbaad6543215f67f1db5502a87d305c21cb3549fa35e251df474a",
+  "size": 9462295,
+  "notes": "Data no abastecimento, já com a hora quando o relógio está certo"
 }
