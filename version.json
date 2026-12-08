@@ -1,8 +1,8 @@
 {
-  "versionCode": 167,
-  "versionName": "0.9.59",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.59.apk",
-  "sha256": "790a430ce64a18bb697e9c33cb95558b17af799b9525e8434766bc3c94ce9846",
-  "size": 9463811,
-  "notes": "placa muda ao acordar volta em 5 s, milha amarela segura sem previsão nova"
+  "versionCode": 169,
+  "versionName": "0.9.60",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.60.apk",
+  "sha256": "6fab2e5780042a9c89e64e1fe765685a1e1593e6f7afd7e1cd513b845d2dafc5",
+  "size": 9464015,
+  "notes": "placa não reinicia por uma recusa do ELM327, aviso de Bluetooth espera a placa voltar"
 }
