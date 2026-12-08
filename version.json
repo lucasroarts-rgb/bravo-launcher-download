@@ -1,8 +1,8 @@
 {
-  "versionCode": 165,
-  "versionName": "0.9.58",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.58.apk",
-  "sha256": "788dd9853e32a292b7d263e270bbaba7454fbd5389af50565cdc56a125563be8",
-  "size": 9463267,
-  "notes": "OBD não fecha mais com o painel na frente, placa volta depois do reinício pelo USB"
+  "versionCode": 167,
+  "versionName": "0.9.59",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.59.apk",
+  "sha256": "790a430ce64a18bb697e9c33cb95558b17af799b9525e8434766bc3c94ce9846",
+  "size": 9463811,
+  "notes": "placa muda ao acordar volta em 5 s, milha amarela segura sem previsão nova"
 }
