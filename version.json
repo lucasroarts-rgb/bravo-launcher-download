@@ -1,8 +1,8 @@
 {
-  "versionCode": 163,
-  "versionName": "0.9.57",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.57.apk",
-  "sha256": "9c8add649badbaad6543215f67f1db5502a87d305c21cb3549fa35e251df474a",
-  "size": 9462295,
-  "notes": "Data no abastecimento, já com a hora quando o relógio está certo"
+  "versionCode": 165,
+  "versionName": "0.9.58",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.58.apk",
+  "sha256": "788dd9853e32a292b7d263e270bbaba7454fbd5389af50565cdc56a125563be8",
+  "size": 9463267,
+  "notes": "OBD não fecha mais com o painel na frente, placa volta depois do reinício pelo USB"
 }
