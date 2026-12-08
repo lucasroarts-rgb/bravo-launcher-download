@@ -1,8 +1,8 @@
 {
-  "versionCode": 177,
-  "versionName": "0.9.64",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.64.apk",
-  "sha256": "947ed17367c5d842a49e531896fb1ee3d8b0bc884c6792b9a096c676b1bead29",
-  "size": 9466771,
-  "notes": "Relatório da central mostra quanto do processador é do launcher e quanto é do resto"
+  "versionCode": 179,
+  "versionName": "0.9.65",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.65.apk",
+  "sha256": "8895ef2a5df19af3e07aa5eabd3d5a15522a7a3b6f6caa4700f322e610578da9",
+  "size": 9467335,
+  "notes": "OBD não fecha com o motor ligado atrás do CarPlay; sem erro falso de Bluetooth ao abrir"
 }
