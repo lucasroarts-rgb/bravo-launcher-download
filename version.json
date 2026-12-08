@@ -1,8 +1,8 @@
 {
-  "versionCode": 169,
-  "versionName": "0.9.60",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.60.apk",
-  "sha256": "6fab2e5780042a9c89e64e1fe765685a1e1593e6f7afd7e1cd513b845d2dafc5",
-  "size": 9464015,
-  "notes": "placa não reinicia por uma recusa do ELM327, aviso de Bluetooth espera a placa voltar"
+  "versionCode": 171,
+  "versionName": "0.9.61",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.61.apk",
+  "sha256": "43df2cff6902ce195d43cbdbc0ce404827ca2941e7292c0443d678671f6005c4",
+  "size": 9464355,
+  "notes": "OBD volta mais rápido quando o app reabre com a placa ligada"
 }
