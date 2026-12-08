@@ -1,8 +1,8 @@
 {
-  "versionCode": 171,
-  "versionName": "0.9.61",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.61.apk",
-  "sha256": "43df2cff6902ce195d43cbdbc0ce404827ca2941e7292c0443d678671f6005c4",
-  "size": 9464355,
-  "notes": "OBD volta mais rápido quando o app reabre com a placa ligada"
+  "versionCode": 173,
+  "versionName": "0.9.62",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.62.apk",
+  "sha256": "570a5d12defdc5b098d7268135d4a4e039c99e9b963f5a65b60900137fbe6bbc",
+  "size": 9467395,
+  "notes": "Equalizador volta sozinho quando o áudio da central reinicia; qualidade alta do CarPlay reaplicada depois do boot; relatório com o estado da central"
 }
