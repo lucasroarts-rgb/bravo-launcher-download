@@ -1,8 +1,8 @@
 {
-  "versionCode": 159,
-  "versionName": "0.9.55",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.55.apk",
-  "sha256": "bf0fc9ca1fd209fb8820430a460d4472218bf219a67c9f23ac06a28307bf1450",
-  "size": 9458579,
-  "notes": "Sugestão de milha amarela com chuva, aviso de CarPlay só com o motor ligado"
+  "versionCode": 161,
+  "versionName": "0.9.56",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.56.apk",
+  "sha256": "920237aaf7f30354d56a9972eecc5bd321eaf95fd09d0b865bd628c85de40671",
+  "size": 9460911,
+  "notes": "Data do abastecimento à mão, data pelo hodômetro das viagens, GPS espera 15 min antes de recomeçar, lista de PIDs lembrada com o HUD"
 }
