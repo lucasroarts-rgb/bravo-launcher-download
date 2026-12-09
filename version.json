@@ -1,8 +1,8 @@
 {
-  "versionCode": 181,
-  "versionName": "0.9.66",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.66.apk",
-  "sha256": "23c7ac788979eadb3e4f06334df85227a93713e07ac866922c66c93ae5e75c53",
-  "size": 9468263,
-  "notes": "GPS segue ligado com o CarPlay na frente e motor ligado; temperatura da central a cada 5 min no registro; relatório diz último boot completo"
+  "versionCode": 183,
+  "versionName": "0.9.67",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.67.apk",
+  "sha256": "110f5cd11bea8310edeedf03e4dff7ffca886fa9a3f85c4f8bdb0e6a0f14978d",
+  "size": 9471507,
+  "notes": "Aviso da luz da injeção e da potência limitada, luz lida no modo HUD, P1220 descrito"
 }
