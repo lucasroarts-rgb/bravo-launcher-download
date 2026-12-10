@@ -1,8 +1,8 @@
 {
-  "versionCode": 183,
-  "versionName": "0.9.67",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.67.apk",
-  "sha256": "110f5cd11bea8310edeedf03e4dff7ffca886fa9a3f85c4f8bdb0e6a0f14978d",
-  "size": 9471507,
-  "notes": "Aviso da luz da injeção e da potência limitada, luz lida no modo HUD, P1220 descrito"
+  "versionCode": 185,
+  "versionName": "0.9.68",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.68.apk",
+  "sha256": "b37402a8917f1bfefdb2c8ca4704a96b697e2c7f6166b17835d13eb7cebaf6a8",
+  "size": 9473751,
+  "notes": "Motivo do fechamento sem aviso, bateria na partida ao lado do código"
 }
