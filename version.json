@@ -1,8 +1,8 @@
 {
-  "versionCode": 187,
-  "versionName": "0.9.69",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.69.apk",
-  "sha256": "5a9df21ddc5c0ed403ec7c2f0b3a968c715148c787e79dd41b52214d5f961655",
-  "size": 9473883,
-  "notes": "Mistura em lenta sem leitura falsa no resumo da viagem"
+  "versionCode": 189,
+  "versionName": "0.9.70",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.70.apk",
+  "sha256": "5ad8b79979f3c95bc86df3c973e2e6f009d3679f5e29d8695306af19aa853486",
+  "size": 9474863,
+  "notes": "Sem modo seguro falso, HUD mais estável, aviso antes da partida"
 }
