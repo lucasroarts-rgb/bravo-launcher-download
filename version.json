@@ -1,8 +1,8 @@
 {
-  "versionCode": 189,
-  "versionName": "0.9.70",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.70.apk",
-  "sha256": "5ad8b79979f3c95bc86df3c973e2e6f009d3679f5e29d8695306af19aa853486",
-  "size": 9474863,
-  "notes": "Sem modo seguro falso, HUD mais estável, aviso antes da partida"
+  "versionCode": 191,
+  "versionName": "0.9.71",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.71.apk",
+  "sha256": "a09ec462df3327ccec61f7e88a0bf3f34abecb3edcdfb2c5b585926a64b4c33a",
+  "size": 9475907,
+  "notes": "Relatório diz quem pediu o fechamento do launcher, ESTACIONEI ignora toque repetido, voz libera memória parada"
 }
