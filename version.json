@@ -1,8 +1,8 @@
 {
-  "versionCode": 191,
-  "versionName": "0.9.71",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.71.apk",
-  "sha256": "a09ec462df3327ccec61f7e88a0bf3f34abecb3edcdfb2c5b585926a64b4c33a",
-  "size": 9475907,
-  "notes": "Relatório diz quem pediu o fechamento do launcher, ESTACIONEI ignora toque repetido, voz libera memória parada"
+  "versionCode": 193,
+  "versionName": "0.9.72",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.72.apk",
+  "sha256": "5b66d294cd25b668a82d2f4198445e4ee926a18a361392ae468b74abb478d740",
+  "size": 9478235,
+  "notes": "Faixas fora da velocidade no HUD Ligado, botão TROQUEI A BATERIA e velocidade do GPS que não congela mais"
 }
