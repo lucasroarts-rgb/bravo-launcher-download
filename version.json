@@ -1,8 +1,8 @@
 {
-  "versionCode": 193,
-  "versionName": "0.9.72",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.72.apk",
-  "sha256": "5b66d294cd25b668a82d2f4198445e4ee926a18a361392ae468b74abb478d740",
-  "size": 9478235,
-  "notes": "Faixas fora da velocidade no HUD Ligado, botão TROQUEI A BATERIA e velocidade do GPS que não congela mais"
+  "versionCode": 195,
+  "versionName": "0.9.73",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.73.apk",
+  "sha256": "b37e652b036320e8c5e69a0f35378b2058d87793f158e7b7c3cc1de06df71ffa",
+  "size": 9483471,
+  "notes": "Relógio de 2025 não engana mais farol, fila e HUD; gravação segura; toque e avisos; GPS e modem 4G no relatório"
 }
