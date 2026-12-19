@@ -1,8 +1,8 @@
 {
-  "versionCode": 195,
-  "versionName": "0.9.73",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.73.apk",
-  "sha256": "b37e652b036320e8c5e69a0f35378b2058d87793f158e7b7c3cc1de06df71ffa",
-  "size": 9483471,
-  "notes": "Relógio de 2025 não engana mais farol, fila e HUD; gravação segura; toque e avisos; GPS e modem 4G no relatório"
+  "versionCode": 197,
+  "versionName": "0.9.74",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.74.apk",
+  "sha256": "3dfc26e108898d3dae06330a2776294dabf575b3ca2869f429ff7c3954dd5e07",
+  "size": 9485431,
+  "notes": "Preço do litro no TOTAL corrigido sozinho, motivo do fechamento de volta, fila guarda 5 relatórios"
 }
