@@ -1,8 +1,8 @@
 {
-  "versionCode": 199,
-  "versionName": "0.9.75",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.75.apk",
-  "sha256": "b84d86b099ae2d5a4eead029e94f8268762a725ab20e1233c3486a3c627e46fe",
-  "size": 9486911,
-  "notes": "Leituras extras do HUD voltam sozinhas no mesmo trajeto, aviso de pausa e últimos valores ao trocar de tela"
+  "versionCode": 201,
+  "versionName": "0.9.76",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.76.apk",
+  "sha256": "c8227530649c1b502b31cf78cdda1806fb25a21f3911d7f8169d49cc502ff6f4",
+  "size": 9486695,
+  "notes": "Carga e TPS não somem mais com o HUD, alarme de aquecimento sem falso no posto"
 }
