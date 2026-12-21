@@ -1,8 +1,8 @@
 {
-  "versionCode": 201,
-  "versionName": "0.9.76",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.76.apk",
-  "sha256": "c8227530649c1b502b31cf78cdda1806fb25a21f3911d7f8169d49cc502ff6f4",
-  "size": 9486695,
-  "notes": "Carga e TPS não somem mais com o HUD, alarme de aquecimento sem falso no posto"
+  "versionCode": 203,
+  "versionName": "0.9.77",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.77.apk",
+  "sha256": "3caa380106b924989bfa5c7a1d164778d4ac72966e4f840d3d6529ffb816026c",
+  "size": 9494891,
+  "notes": "Placa abre o OBD sozinha, teste de bateria, etanol ou gasolina medido certo"
 }
