@@ -1,8 +1,8 @@
 {
-  "versionCode": 203,
-  "versionName": "0.9.77",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.77.apk",
-  "sha256": "3caa380106b924989bfa5c7a1d164778d4ac72966e4f840d3d6529ffb816026c",
-  "size": 9494891,
-  "notes": "Placa abre o OBD sozinha, teste de bateria, etanol ou gasolina medido certo"
+  "versionCode": 205,
+  "versionName": "0.9.78",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.78.apk",
+  "sha256": "30394ba289a6fd2b69ea9d1e9a7a5320b39e8b566fdb8cb88f8db949e0715a05",
+  "size": 9495239,
+  "notes": "Procura atualização mesmo com o relógio errado e quando a internet aparece"
 }
