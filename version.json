@@ -1,8 +1,8 @@
 {
-  "versionCode": 205,
-  "versionName": "0.9.78",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.78.apk",
-  "sha256": "30394ba289a6fd2b69ea9d1e9a7a5320b39e8b566fdb8cb88f8db949e0715a05",
-  "size": 9495239,
-  "notes": "Procura atualização mesmo com o relógio errado e quando a internet aparece"
+  "versionCode": 207,
+  "versionName": "0.9.79",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.79.apk",
+  "sha256": "ea4947fd2aadc936021a6e111e515c45e54da11ae564d470fd29b35e503f904d",
+  "size": 9498115,
+  "notes": "Correção do acesso USB na gravação do firmware 20 da placa e novas proteções"
 }
