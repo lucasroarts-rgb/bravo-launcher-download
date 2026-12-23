@@ -1,8 +1,8 @@
 {
-  "versionCode": 207,
-  "versionName": "0.9.79",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.79.apk",
-  "sha256": "ea4947fd2aadc936021a6e111e515c45e54da11ae564d470fd29b35e503f904d",
-  "size": 9498115,
-  "notes": "Correção do acesso USB na gravação do firmware 20 da placa e novas proteções"
+  "versionCode": 209,
+  "versionName": "0.9.80",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.80.apk",
+  "sha256": "3c1ca803fd703994763af71788b62de6e4a949b49b4c2bb1eb4e8e0eff141f27",
+  "size": 9508003,
+  "notes": "Diário de reinícios da central, HUD mais protegido, envio que continua de onde parou e quadro da mistura"
 }
