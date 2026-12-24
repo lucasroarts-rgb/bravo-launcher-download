@@ -1,8 +1,8 @@
 {
-  "versionCode": 217,
-  "versionName": "0.9.84",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.84.apk",
-  "sha256": "5898c9c97443829e47813e49809bccbd119dc399bda21e7f1a066d20d454160a",
-  "size": 9517095,
-  "notes": "Atalho da Oficina em Utilidades e teste do sensor de ré que tenta de novo quando não ouve a rede do carro"
+  "versionCode": 219,
+  "versionName": "0.9.85",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.85.apk",
+  "sha256": "9a68851bbd1185be93e3cd9c62fd95fa41cc10f07382f3a0b0ed2487bace3440",
+  "size": 9519855,
+  "notes": "Escuta automática do sensor de ré: ao engatar a ré com o motor ligado, o app ouve a rede do carro até a câmera fechar"
 }
