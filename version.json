@@ -1,8 +1,8 @@
 {
-  "versionCode": 215,
-  "versionName": "0.9.83",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.83.apk",
-  "sha256": "fb0be44db33954b032bd8878f9f769c71bc89eaa3ee80ef810898b4e961db7ea",
-  "size": 9516323,
-  "notes": "HUD volta a ligar na partida, velocidade atualiza mais rápido e teste da faixa por cima da câmera de ré"
+  "versionCode": 217,
+  "versionName": "0.9.84",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.84.apk",
+  "sha256": "5898c9c97443829e47813e49809bccbd119dc399bda21e7f1a066d20d454160a",
+  "size": 9517095,
+  "notes": "Atalho da Oficina em Utilidades e teste do sensor de ré que tenta de novo quando não ouve a rede do carro"
 }
