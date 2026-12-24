@@ -1,8 +1,8 @@
 {
-  "versionCode": 209,
-  "versionName": "0.9.80",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.80.apk",
-  "sha256": "3c1ca803fd703994763af71788b62de6e4a949b49b4c2bb1eb4e8e0eff141f27",
-  "size": 9508003,
-  "notes": "Diário de reinícios da central, HUD mais protegido, envio que continua de onde parou e quadro da mistura"
+  "versionCode": 211,
+  "versionName": "0.9.81",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.81.apk",
+  "sha256": "6194543d26466f5496852dc89499c5ec59d18bedc65b4510af09b6bef370a051",
+  "size": 9509059,
+  "notes": "HUD não é mais interrompido ao religar o motor"
 }
