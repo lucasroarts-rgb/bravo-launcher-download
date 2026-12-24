@@ -1,8 +1,8 @@
 {
-  "versionCode": 219,
-  "versionName": "0.9.85",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.85.apk",
-  "sha256": "9a68851bbd1185be93e3cd9c62fd95fa41cc10f07382f3a0b0ed2487bace3440",
-  "size": 9519855,
-  "notes": "Escuta automática do sensor de ré: ao engatar a ré com o motor ligado, o app ouve a rede do carro até a câmera fechar"
+  "versionCode": 221,
+  "versionName": "0.9.86",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.86.apk",
+  "sha256": "0d7d6098f90450a8eea155b13672514e64c35e0e2a8e19d121ce70839266e76c",
+  "size": 9523215,
+  "notes": "Lê o sensor de ré pelo app da própria central, sem usar o OBD"
 }
