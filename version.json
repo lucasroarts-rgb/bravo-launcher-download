@@ -1,8 +1,8 @@
 {
-  "versionCode": 221,
-  "versionName": "0.9.86",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.86.apk",
-  "sha256": "0d7d6098f90450a8eea155b13672514e64c35e0e2a8e19d121ce70839266e76c",
-  "size": 9523215,
-  "notes": "Lê o sensor de ré pelo app da própria central, sem usar o OBD"
+  "versionCode": 223,
+  "versionName": "0.9.87",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.87.apk",
+  "sha256": "09d35d515016e8f387923d794d3f82af1b91c8ba748b5dee8ff4052fc2ee4e2d",
+  "size": 9525355,
+  "notes": "Barras do sensor de ré sobre a câmera"
 }
