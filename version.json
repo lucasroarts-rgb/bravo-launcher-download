@@ -1,8 +1,8 @@
 {
-  "versionCode": 211,
-  "versionName": "0.9.81",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.81.apk",
-  "sha256": "6194543d26466f5496852dc89499c5ec59d18bedc65b4510af09b6bef370a051",
-  "size": 9509059,
-  "notes": "HUD não é mais interrompido ao religar o motor"
+  "versionCode": 213,
+  "versionName": "0.9.82",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.82.apk",
+  "sha256": "996d3fef7b0f309f744c45c6a121437e5827582780e64ee40e5c64f745a2cf0e",
+  "size": 9515131,
+  "notes": "Teste do sensor de ré de fábrica na Oficina"
 }
