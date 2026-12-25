@@ -1,8 +1,8 @@
 {
-  "versionCode": 223,
-  "versionName": "0.9.87",
-  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.87.apk",
-  "sha256": "09d35d515016e8f387923d794d3f82af1b91c8ba748b5dee8ff4052fc2ee4e2d",
-  "size": 9525355,
-  "notes": "Barras do sensor de ré sobre a câmera"
+  "versionCode": 225,
+  "versionName": "0.9.88",
+  "url": "https://lucasroarts-rgb.github.io/bravo-launcher-download/Bravo-Launcher-v0.9.88.apk",
+  "sha256": "2bbf480b9728dedcb4b9eaf376d4cdbda726cc5c9abb9b92749f10503210bd21",
+  "size": 9532499,
+  "notes": "Conserto da leitura do sensor de ré e som na frente ou atrás"
 }
